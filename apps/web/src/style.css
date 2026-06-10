@@ -1,0 +1,257 @@
+:root {
+  font-family:
+    Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  color: #1d2433;
+  background: #f5f6f8;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+.app-loading,
+.login-page {
+  min-height: 100vh;
+  display: grid;
+  place-items: center;
+}
+
+.login-panel {
+  width: min(360px, calc(100vw - 32px));
+  display: grid;
+  gap: 16px;
+  padding: 24px;
+  background: white;
+  border: 1px solid #d9dee8;
+  border-radius: 8px;
+}
+
+.login-panel label,
+.filter-panel label {
+  display: grid;
+  gap: 6px;
+  font-size: 13px;
+  color: #526070;
+}
+
+.login-panel input,
+.filter-panel input,
+.filter-panel select {
+  width: 100%;
+  min-height: 36px;
+  padding: 6px 10px;
+  border: 1px solid #cad2df;
+  border-radius: 6px;
+  background: white;
+  color: #1d2433;
+}
+
+.login-panel button,
+.header-actions button,
+.floor-plan-options button {
+  min-height: 36px;
+  border: 1px solid #b8c2d0;
+  border-radius: 6px;
+  background: #ffffff;
+  color: #1d2433;
+}
+
+.login-panel button[type="submit"],
+.header-actions button:first-child {
+  background: #1565c0;
+  border-color: #1565c0;
+  color: white;
+}
+
+.form-error {
+  margin: 0;
+  color: #b42318;
+}
+
+.map-search-page {
+  height: 100vh;
+  display: grid;
+  grid-template-rows: auto 1fr;
+}
+
+.app-header {
+  min-height: 64px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 16px;
+  padding: 10px 16px;
+  border-bottom: 1px solid #d9dee8;
+  background: #ffffff;
+}
+
+.app-header h1,
+.app-header p {
+  margin: 0;
+}
+
+.app-header h1 {
+  font-size: 20px;
+}
+
+.app-header p {
+  color: #667085;
+  font-size: 13px;
+}
+
+.header-actions {
+  display: flex;
+  gap: 8px;
+}
+
+.header-actions button {
+  padding: 0 12px;
+}
+
+.workspace {
+  min-height: 0;
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 420px;
+}
+
+.map-pane {
+  position: relative;
+  min-width: 0;
+  min-height: 0;
+  background: #dfe6ee;
+}
+
+.map-canvas {
+  width: 100%;
+  height: 100%;
+}
+
+.map-placeholder {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  padding: 24px;
+  color: #526070;
+  text-align: center;
+}
+
+.side-panel {
+  min-height: 0;
+  display: grid;
+  grid-template-rows: auto auto 1fr;
+  border-left: 1px solid #d9dee8;
+  background: #ffffff;
+}
+
+.filter-panel {
+  display: grid;
+  gap: 12px;
+  padding: 14px;
+  border-bottom: 1px solid #e4e8ef;
+}
+
+.filter-row {
+  display: flex;
+  align-items: end;
+  gap: 12px;
+}
+
+.filter-row label {
+  flex: 1;
+}
+
+.loading-chip {
+  padding: 6px 10px;
+  border-radius: 999px;
+  background: #eef4ff;
+  color: #175cd3;
+  font-size: 12px;
+}
+
+.filter-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+}
+
+.floor-plan-options {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.floor-plan-options button {
+  min-height: 30px;
+  padding: 0 9px;
+  font-size: 12px;
+}
+
+.floor-plan-options button.selected {
+  background: #17324d;
+  border-color: #17324d;
+  color: white;
+}
+
+.room-list {
+  min-height: 0;
+  overflow: auto;
+  display: grid;
+  align-content: start;
+  gap: 8px;
+  padding: 12px;
+}
+
+.room-card {
+  display: grid;
+  gap: 5px;
+  width: 100%;
+  padding: 12px;
+  text-align: left;
+  border: 1px solid #d9dee8;
+  border-radius: 8px;
+  background: #ffffff;
+  color: #344054;
+}
+
+.room-card:hover {
+  border-color: #1565c0;
+  background: #f8fbff;
+}
+
+.room-title {
+  color: #1d2433;
+  font-weight: 700;
+}
+
+.empty-state {
+  margin: 24px 0;
+  color: #667085;
+  text-align: center;
+}
+
+@media (max-width: 900px) {
+  .workspace {
+    grid-template-columns: 1fr;
+    grid-template-rows: 48vh 1fr;
+  }
+
+  .side-panel {
+    border-left: 0;
+    border-top: 1px solid #d9dee8;
+  }
+}

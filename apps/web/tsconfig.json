@@ -1,0 +1,21 @@
+{
+  "extends": "../../tsconfig.base.json",
+  "compilerOptions": {
+    "baseUrl": ".",
+    "paths": {
+      "@utils/*": ["src/utils/*"],
+      "@models/*": ["src/models/*"],
+      "@clients/*": ["src/clients/*"],
+      "@stores/*": ["src/stores/*"],
+      "@presenters/*": ["src/presenters/*"],
+      "@controllers/*": ["src/controllers/*"],
+      "@local-states/*": ["src/local-states/*"],
+      "@use-cases/*": ["src/use-cases/*"],
+      "@ui/*": ["src/ui/*"]
+    },
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "types": ["vite/client", "google.maps"],
+    "jsx": "preserve"
+  },
+  "include": ["src/**/*.ts", "src/**/*.vue", "vite.config.ts"]
+}
